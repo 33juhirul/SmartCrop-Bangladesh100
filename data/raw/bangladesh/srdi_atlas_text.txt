@@ -1,0 +1,952 @@
+                                                “
+  The first national soil fertility maps were prepared by
+Soil Resource Development Institute (SRDI) in 1998. Soil
+ fertility maps includes phosphorus, potassium, sulfur,
+       Zinc, boron, organic matter and pH status maps.
+ .................................................................................................................
+         Second soil fertility maps include phosphorus,
+  potassium, sulfur, Zinc, boron, organic matter and pH
+                                                                                                                          Soil
+                                                                                                                       Fertility
+                                                                                                                         Atlas
+                     status maps were prepared in 2010.
+
+
+                                                                                                                     BANGLADESH
+ .................................................................................................................
+      Soil Fertility Atlas Bangladesh 2020, includes
+  phosphorus (Loamy to Clayey Soils of Upland Crops),
+   phosphorus (Loamy to Clayey Soils of Wetland Rice
+
+
+                                                                                                                         2020
+   Crops), potassium (Loamy to Clayey Soils of Upland
+
+
+
+
+                                                “
+Crops), potassium (Loamy to Clayey Soils of Wetland Rice
+ Crops), sulfur (Loamy to Clayey Soils of Upland Crops),
+  sulfur (Loamy to Clayey Soils of Wetland Rice Crops),
+zinc, boron, calcium, magnesium, pH and organic matter
+                         status map.
+
+
+
+
+                                                                                                                      Strengthening of Soil Research and
+                                                                                                                       Research Facilities (SRSRF) Project
+
+
+
+                                                                                                                      Soil Resource Development Institute (SRDI)
+                                                                                                                                Ministry of Agriculture
+     Soil
+  Fertility
+    Atlas
+BANGLADESH
+    2020
+
+
+Strengthening of Soil Research and
+ Research Facilities (SRSRF) Project
+
+
+
+
+Soil Resource Development Institute (SRDI)
+          Ministry of Agriculture
+                                                                                                                                                                                                ............................................................................................................................................
+
+                                                                                                                                                                                                                                                      Author:
+                                                                                                                                                                                                                                                 Md. Nazmul Hasan
+                                                                                                                                                                                                                                     National Consultant: Soil Fertility Expert
+                                                                                                                 Copyright:                                                                                                  SRSRF Project, Soil Resource Development Institute (SRDI)
+
+
+
+
+                                       .......................................................................
+                                                                                                                 @ Soil Resource Development Institute (SRDI), Ministry of Agriculture. 2020
+                                                                                                                                                                                                                                                         Edited:
+                                                                                                                 ISBN:
+                                                                                                                 978-984-34-9895-3                                                                                                                 Dr. Md. Abdul Bari
+                                                                                                                                                                                                                                                     Project Director
+                                                                                                                 Date of Publication:                                                                                                               SRSRF Project &
+                                                                                                                 December 2020                                                                                                                   Chief Scientific Officer
+                                                                                                                                                                                                                                       Soil Resource Development Institute (SRDI)
+                                                                                                                 Soil Resource Development Institute (SRDI)
+                                                                                                                 Ministry of Agriculture
+                                                                                                                                                                                                                                                      Overviewed:
+                                                                                                                 Krishi Khamar Sarak, Dhaka-1215
+                                                                                                                 Bangladesh                                                                                                                     Bidhan Kumar Bhander
+                                                                                                                                                                                                                                                    Director General
+     02                                                                                                                                                                                                                                                                                                                                             03
+                                                                                                                 Prepared under the activities of Strengthening of Soil Research and Research                                          Soil Resource Development Institute (SRDI)
+                                                                                                                 Facility (SRSRF) Project, Soil Resource Development Institute (SRDI)
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                                                                                                                                                           Soil Fertility Atlas Bangladesh 2020
+                                                                                                                                                                                                Citation:
+                                                                                                                 Cover Inside design & Printing:
+                                                                                                                 redline                                                                        SRDI, 2020. Soil Fertility Atlas Bangladesh 2020. Soil Resource Development Institute, Ministry of
+                                                                                                                                                                                                Agriculture, Bangladesh. pp.36
+                                                                                                                                                                                                ............................................................................................................................................
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       Understanding the necessity of updated national soil fertility maps
+
+
+
+
+                                                                                                                                                                                                                                                                                         ...........................................................................................................................................................................
+                                                                                                                                                                                                               Prologue
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       “Strengthening of Soil Research and Research Facilities (SRSRF)”
+
+
+
+
+                                       .....................................................................................................................................................................
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       project under SRDI took initiative to prepare new national level soil
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       fertility maps. Soil Resources Development Institute collected soil
+                                                                                                                                                                                                               The first national soil fertility maps were prepared by Soil Resource
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       samples during semi-detailed soil survey conducted for preparing
+                                                                                                                                                                                                               Development Institute (SRDI) in 1998. These maps were prepared on
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       “Land and Soil Resources Utilization Guides” for every upazilas of the
+                                                                                                                                                                                                               the basis of soil nutrient data generated during Reconnaissance
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       country. Sample intensity is at least one sample for every 200
+                                                                                                                                                                                                               Survey (RSS) and semi-detailed soil survey for the preparation of
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       hectares of land. Intensity increases with the differences in the
+                                                                                                                                                                                                               upazila wise “Land and Soil Resources Utilization Guides” popularly
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       physiography, agro-ecological zones, mapping units, land type, soil
+                                                                                                                                                                                                               known as “Upazila Nirdeshika”. Soil fertility maps includes
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       group etc. Collected soil samples were analyzed for plant nutrients
+                                                                                                                                                                                                               phosphorus, potassium, sulfur, Zinc, boron, organic matter and pH
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       such as nitrogen, phosphorus, potassium, sulfur, zinc, boron, calcium,
+                                                                                                                                                                                                               status maps. These maps were incorporated in “Fertilizer
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       magnesium, iron, copper, manganese and also for soil pH, organic
+                                                                                                                                                                                                               Recommendation Guide-2005”. Second soil fertility maps include
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       matter and soil salinity. These chemical data were inserted in
+                                                                                                                                                                                                               phosphorus, potassium, sulfur, Zinc, boron, organic matter and pH
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       UpazilaNirdeshika as hard copy and also digitized in GIS platform.
+                                                                                                                                                                                                               status maps were prepared in 2010. These maps were prepared on
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       First round of soil survey and Upazila Nirdeshika publication
+                                                                                                                                                                                                               the basis of soil nutrient database generated for the preparation of
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       completed during 1985 to 2002. Second round of survey and
+                                                                                                                                                                                                               Upazila Nirdeshika. These maps also incorporated in “Fertilizer
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       publication is going on and so far, 245 Upazila Nirdeshika is already
+                                                                                                                                                                                                               Recommendation Guide-2012” and “Fertilizer Recommendation
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       published and chemical data is digitized in GIS platform. Present Soil
+                                                                                                                                                                                                               Guide-2018”. Phosphorus status map was made for only for Loamy to
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       Fertility Maps 2020, are prepared, based on soil chemical data of the
+                                                                                                                                                                                                               Clayey Soils of Wetland Rice Crops considering critical limits and
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       upazila nirdeshika updated up to 2018. Maps included phosphorus
+                                                                                                                                                                                                               fertility class for modified Olsen method (neutral to calcareous soils)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       (Loamy to Clayey Soils of Upland Crops), phosphorus (Loamy to
+                                                                                                                                                                                                               values for both Bray & Kurtz method (Acid soils) values and modified
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       Clayey Soils of Wetland Rice Crops), potassium (Loamy to Clayey Soils
+                                                                                                                                                                                                               Olsen method values. Potassium and sulfur status maps were
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       of Upland Crops), potassium (Loamy to Clayey Soils of Wetland Rice
+                                                                                                                                                                                                               prepared for Loamy to Clayey Soils of Wetland Rice Crops. Zinc and
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       Crops), sulfur (Loamy to Clayey Soils of Upland Crops), sulfur (Loamy
+     04                                                                                                                                                                                                        Boron status maps were prepared considering as usual soil fertility                                                                                                                                                                                                                                                                   05
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       to Clayey Soils of Wetland Rice Crops), zinc, boron, calcium,
+                                                                                                                                                                                                               class described in “Fertilizer Recommendation Guide- 2005, 2012 and
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       magnesium, pH and organic matter status map. Nitrogen status map
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            Soil Fertility Atlas Bangladesh 2020
+                                                                                                                                                                                                               2018”. Soil Reaction (pH) and Soil Organic Matter (SOM) status maps
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       is not prepared as because nitrogen status is between very low to low
+                                                                                                                                                                                                               were also prepared, considering classification described in Fertilizer
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       in entire country. These maps may further be updated with the
+                                                                                                                                                                                                               Recommendation Guides. There is an urgent necessity to have new
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       availability of new data.
+                                                                                                                                                                                                               soil fertility maps by National Agricultural Research System (NARS)
+                                                                                                                                                                                                               scientists and also by Bangladesh Agricultural Research Council                                                                                                                                                                                         These maps will be useful for fertilizer management planning,
+                                                                                                                                                                                                               (BARC). These maps were used in Agro-Ecological Zones (AEZ) wise                                                                                                                                                                                        procurement of fertilizers, distribution and for fertilizer
+                                                                                                                                                                                                               fertilizer recommendation for major crops and cropping patterns of                                                                                                                                                                                      recommendations broadly. More over these maps may be useful for
+                                                                                                                                                                                                               that particular AEZ. These maps also used for the estimation of                                                                                                                                                                                         next Fertilizer Recommendation Guide to be prepared by Bangladesh
+                                                                                                                                                                                                               fertilizer requirements and distribution of fertilizers. These data and                                                                                                                                                                                 Agricultural Research Council (BARC) and these maps will serve for
+                                                                                                                                                                                                               maps were also used in location specific soil fertility management.                                                                                                                                                                                     selection of research topic and research sites.
+                                       Contents
+                                       Background                                                                        08
+                                       Methodology                                                                       11   21. Boron status (% of arable lands) under different fertility class           32
+                                                                                                                              22. Calcium Status Map, Year 2020                                              33
+                                       List of figures
+                                                                                                                              23. Calcium status (% of arable lands) under different fertility class         34
+                                       1.   Workflow for developing Digital Soil Mapping (DSM)                           12
+                                                                                                                              24. Magnesium Status Map, Year 2020                                            35
+                                       2.   Soil Reaction (pH) Status, Year Map 2020                                     13
+                                                                                                                              25. Magnesium status (% of arable lands) under different fertility class       36
+                                       3.   Soil reaction status (% of arable lands) under different class               14
+                                       4.   Soil Organic Matter Status Map, Year 2020                                    15
+                                       5.   Soil organic matter status (% of arable lands) under different class         16   List of tables
+                                       6.   Phosphorus Status Map for Loamy to Clayey Soils of Upland Crops, Year 2020   17   1.   Soil reaction (pH) status (area and percentage of arable lands)
+                                       7.   Phosphorus status (% of arable lands) under different fertility class for              under different pH class                                                  14
+                                            loamy to clayey soils of upland crops                                        18
+                                                                                                                              2.   Organic matter status (area and percentage of arable lands)
+                                       8.   Phosphorus Status Map for Loamy to Clayey Soils of                                     under different pH class                                                  16
+                                            Wetland Rice Crops, Year 2020                                                19
+                                                                                                                              3.   Phosphorus status (area and percentage of arable lands) under different
+                                       9.   Phosphorus status (% of arable lands) under different fertility class for              fertility class for loamy to clayey soils of upland crops                 18
+                                            loamy to clayey soils of wetland rice crops                                  20
+                                                                                                                              4.   Phosphorus status (area and percentage of arable lands) under different
+                                       10. Potassium Status Map for Loamy to Clayey Soils of Upland Crops, Year 2020     21        fertility class for loamy to clayey soils of wetland rice crops           20
+                                       11. Potassium status (% of arable lands) under different fertility class for           5.   Potassium status (area and percentage of arable lands) under different
+                                           loamy to clayey soils of upland crops                                         22        fertility class for loamy to clayey soils of upland crops                 22
+                                       12. Potassium Status Map for Loamy to Clayey Soils of
+                                                                                                                              6.   Potassium status (area and percentage of arable lands) under different
+                                           Wetland Rice Crops, Year 2020                                                 23
+                                                                                                                                   fertility class for loamy to clayey soils of wetland rice crops           24
+     06                                13. Potassium status (% of arable lands) under different fertility class for                                                                                                     07
+                                                                                                                              7.   Sulphur status (area and percentage of arable lands) under different
+                                           loamy to clayey soils of wetland rice crops                                   24
+                                                                                                                                   fertility class for loamy to clayey soils of upland crops                 26
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                              Soil Fertility Atlas Bangladesh 2020
+                                       14. Sulphur Status Map for Loamy to Clayey Soils of Upland Crops, Year 2020       25
+                                                                                                                              8.   Sulphur status (area and percentage of arable lands) under different
+                                       15. Sulphur status (% of arable lands) under different fertility class for                  fertility class for loamy to clayey soils of wetland rice crops           28
+                                           loamy to clayey soils of upland crops                                         26
+                                                                                                                              9.   Zinc status (area and percentage of arable lands)
+                                       16. Sulphur Status Map for Loamy to Clayey Soils of                                         under different fertility class                                           30
+                                           Wetland Rice Crops, Year 2020                                                 27
+                                                                                                                              10. Boron status (area and percentage of arable lands)
+                                       17. Sulphur status (% of arable lands) under different fertility class for
+                                                                                                                                  under different fertility class                                            32
+                                           loamy to clayey soils of wetland rice crops                                   28
+                                                                                                                              11. Calcium status (area and percentage of arable lands)
+                                       18. Zinc Status Map, Year 2020                                                    29
+                                                                                                                                  under different fertility class                                            34
+                                       19. Zinc status (% of arable lands) under different fertility class               30
+                                                                                                                              12. Magnesium status (area and percentage of arable lands)
+                                       20. Boron Status Map, Year 2020                                                   31       under different fertility class                                            36
+                                       Background                                                                                  crops. Deficiencies of Fe and Cl are not yet found. It is estimated that the overall
+                                                                                                                                   N balance of Bangladesh soils is negative, the P balance near zero and the K
+                                       As a first step of graduation from developing to developed country ensuring food            balance is highly negative.
+                                       security, necessity of sustainable and environment-friendly agricultural system is
+                                                                                                                                   The first national soil fertility maps were prepared by Soil Resource Development
+                                       imperative. To make Bangladesh food sufficient agriculture sector has been given
+                                                                                                                                   Institute (SRDI) in 1998. These maps were prepared on the basis of soil nutrient
+                                       highest priority. The government is trying sincerely for developing agriculture
+                                                                                                                                   data generated during Reconnaissance Survey (RSS) and semi-detailed soil
+                                       sector in consideration with 7th five-year plan, National Agriculture Policy and
+                                                                                                                                   survey for the preparation of upazila wise “Land and Soil Resources Utilization
+                                       SDG. As per vision 2021, sufficiency in food was targeted by 2013. Despite
+                                                                                                                                   Guides” popularly known as “UpazilaNirdeshika”. Soil fertility maps includes
+                                       population growth, various steps were taken by present pro people government
+                                                                                                                                   phosphorus, potassium, sulfur, Zinc, boron, organic matter and pH status maps.
+                                       to make Bangladesh food sufficient before estimated time.
+                                                                                                                                   These maps were incorporated in “Fertilizer Recommendation Guide-2005”.
+                                       The expansion of modern agricultural farming practices like use of High Yielding            Second soil fertility maps include phosphorus, potassium, sulfur, Zinc, boron,
+                                       Variety (HYV) together with intensified cultivation is needed to ensure food for            organic matter and pH status maps were prepared in 2010. These maps were
+                                       all, which leads to an increased demand for fertilizers. Therefore, it is necessary         prepared on the basis of soil nutrient database generated for the preparation of
+                                       to ensure timely supply of both organic and chemical fertilizers to meet the                Upazila Nirdeshika. These maps also incorporated in “Fertilizer Recommendation
+                                       nutritional demand of these varieties. The use of chemical fertilizer is increasing         Guide-2012” and “Fertilizer Recommendation Guide-2018”. Phosphorus status
+                                       with the increased demand for food production in the country. The use of urea               map was made for only for Loamy to Clayey Soils of Wetland Rice Crops
+                                       fertilizer alone is the highest in the agriculture of the country. In FY2017-18, the        considering critical limits for modified Olsen method (neutral to calcareous
+                                       total quantity of fertilizer used was 50.93 lakh MT, of which the use of Urea               soils) values for both Bray & Kurtz method (Acid soils) values and modified Olsen
+                                       fertilizer is 24.27 lakh MT. Development support in fertilizer was 5200.67 crore            method values. Potassium and sulfur status maps were prepared for Loamy to
+                                       taka in FY2017-18.                                                                          Clayey Soils of Wetland Rice Crops. Zinc and Boron status maps were prepared
+                                                                                                                                   considering as usual soil fertility class described in “Fertilizer Recommendation
+                                       The fertility status of different region of the country varies considerably.
+                                                                                                                                   Guide- 2005, 2012 and 2018”. Soil Reaction (pH) and Soil Organic Matter (SOM)
+                                       Individual farmers have fragmented the land into smaller pieces causing wide
+                                                                                                                                   status maps were also prepared, considering classification described in Fertilizer
+                                       variation in the management of each piece of land. This leads to a large variation
+                                                                                                                                   Recommendation Guides. There is an urgent necessity to have new soil fertility
+                                       in fertility level even between adjacent plots. Realizing the difficulties of
+                                                                                                                                   maps by National Agricultural Research System (NARS) scientists and also by
+                                       generalization of fertility level, only an indicative status fertility level in different
+     08                                                                                                                            Bangladesh Agricultural Research Council (BARC). These maps were used in                    09
+                                       regions of the country is shown in the maps in this atlas.
+                                                                                                                                   Agro-Ecological Zones (AEZ) wise fertilizer recommendation for major crops and
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                                      Soil Fertility Atlas Bangladesh 2020
+                                       There is an increasing trend in soil health degradation which can be attributed to          cropping patterns of that particular AEZ. These maps also used for the estimation
+                                       higher crop removal due to increasing cropping intensity, use of modern varieties           of fertilizer requirements and distribution of fertilizers. These data and maps
+                                       of crops (HYVs and hybrids), soil erosion, soil salinity, soil acidity, deforestation,      were also used in location specific soil fertility management.
+                                       nutrient leaching and minimum manure application. These factors are mostly
+                                                                                                                                   Understanding the necessity of updated national soil fertility maps “Soil
+                                       due to irrational human interventions. Consequently, with advancement of time,
+                                                                                                                                   Research and Research Facilities (SRSRF)” project under SRDI took initiative to
+                                       new nutrient deficiency arises. Chronologically N, P, K, S, Zn and B deficiencies
+                                                                                                                                   prepare new national level soil fertility maps.Soil Resources Development
+                                       have appeared. Magnesium deficiency is reported in Old Himalayan Piedmont
+                                                                                                                                   Institute collected soil samples during semi-detailed soil survey conducted for
+                                       Plain and Tista Floodplain soils. Calcium deficiency also arises in Old Himalayan
+                                                                                                                                   preparing “Land and Soil Resources Utilization Guides” for every upazilas of the
+                                       Piedmont Plain and Tista, part of Brahmaputra Flood Plain and North and
+                                                                                                                                   country. Sample intensity is at least one sample for every 200 hectares of land.
+                                       Eastern Hills. There is sporadic information of Cu, Mo and Mn deficiencies in
+                                       Intensity increases with the differences in the physiography, agro-ecological
+                                       zones, mapping units, land type, soil group etc. Collected soil samples were
+                                                                                                                             Methodology
+                                       analyzed for plant nutrients such as nitrogen, phosphorus, potassium, sulphur,        The present study was carried out in the area of the cultivable land of
+                                       zinc, boron, calcium, magnesium, iron, copper, manganese and also for soil pH,        Bangladesh (26° 37' 54.86" N and 87° 59' 59.96" E, and 20° 34' 1.85" N and 92° 40'
+                                       organic matter and soil salinity. These chemical data were inserted in Upazila        40.93" E), with a total area of 14757000 hectares.
+                                       Nirdeshika as hard copy and also digitized in GIS platform. First round of soil
+                                                                                                                             The soil sample points were collected from the upazila Nirdeshika.The soil
+                                       survey and Upazila Nirdeshika publication completed during 1985 to 2002.
+                                                                                                                             samples were subjected to physical and chemical analyses according to SRDI
+                                       Second round of survey and publication is going on and so far, 245 Upazila
+                                                                                                                             module for upazila Nirdeshika. The mapping units (MUs) were defined by
+                                       Nirdeshika is already published and chemical data is digitized in GIS platform.
+                                                                                                                             grouping areas of soils on a 1:50,000 scale, according to the upazila Nirdeshika.
+                                       Present Soil Fertility Maps 2020, are prepared, based on soil chemical data of the
+                                                                                                                             The upazila Soil and landform map was delineated using visual interpretation of
+                                       upazila nirdeshika updated up to 2018. Maps included phosphorus (Loamy to
+                                                                                                                             the soil distribution in the area. Soil-landscape relationships were established
+                                       Clayey Soils of Upland Crops), phosphorus (Loamy to Clayey Soils of Wetland Rice
+                                                                                                                             using visual interpretation of field observations, soil descriptions, and the
+                                       Crops), potassium (Loamy to Clayey Soils of Upland Crops), potassium (Loamy to
+                                                                                                                             subsidiary Aerial Photos and topographic maps.
+                                       Clayey Soils of Wetland Rice Crops), sulfur (Loamy to Clayey Soils of Upland
+                                       Crops), sulfur (Loamy to Clayey Soils of Wetland Rice Crops), zinc, boron, calcium,   Due to the large amount of data available for use as covariates in modelling, it
+                                       magnesium, pH and organic matter status map. Nitrogen status map is not               was necessary to use a data-mining technique to select the most suitable
+                                       prepared as because nitrogen status is between very low to low in entire country.     dataset as an optimal set of predictors to run the model, affording the lowest
+                                       These maps may further be updated with the availability of new data.                  error. Generally, we use smaller neighborhoods or a minimum number of points
+                                                                                                                             when the phenomenon has a great amount of variation.
+                                       These maps will be useful for fertilizer management planning, procurement of
+                                       fertilizers, distribution and for fertilizer recommendations broadly. More over       We used a selection process where the covariates were ranked based on their
+                                       these maps may be useful for next Fertilizer Recommendation Guide to be               importance, selecting the top twelve with highest importance for soil mapping.
+                                       prepared by Bangladesh Agricultural Research Council (BARC) and these maps            The selection procedure was performed by using the IDW, combined with
+                                       will serve for selection of research topic and research sites.                        correlation analyses for removal of covariates with higher correlation with
+                                                                                                                             others. Inverse distance weighted (IDW) interpolation determines cell values
+                                                                                                                             using a linearly weighted combination of a set of sample points. The weight is a
+      10                                                                                                                     function of inverse distance. The surface being interpolated should be that of a             11
+                                                                                                                             locationally dependent variable.
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                              Soil Fertility Atlas Bangladesh 2020
+                                                                                                                             Workflow for developing DSM shown below
+                                                        Compilation of
+                                                       Soil Legacy Data
+
+
+                                                                                                    Outer Boundary
+                                                                                                    latest River Shape
+                                             Generation of Spatial Information
+                                                                                                    Area of Sundarban
+                                                                                                    Reserved Forest
+
+
+
+                                                      Covariate Selection
+
+
+
+
+                                            Spatial Interpolation and Regrassion
+                                                                                                       Raster Map
+                                                            (IDW)
+
+
+
+                                                          Reclassify
+                                                   (through value of class)
+
+
+
+                                                         Conversion
+                                                      (Raster to Feature)
+
+       12                                                                                                                                                                          13
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                        Soil Fertility Atlas Bangladesh 2020
+                                                      Overlay Execution
+                                                                                                     Generalization
+                                                     (Erase and Update)
+
+
+
+                                                      Validation and
+                                                   Uncertainty Estimation                          Digital Soil Mapping
+
+
+
+
+                                       Fig. 1 Workflow for developing Digital Soil Mapping (DSM)
+
+
+
+                                                                                                                          Fig.2 Soil Reaction (pH) Status Map, Year 2020.
+                                                                     Soil Reaction (pH) 2020
+
+
+                                                                                  0.18
+                                                                               0.2     3.23
+                                                                 17.00
+
+                                                                                                                         Very Strongly Acidic
+                                                                                                                         Strongly Acidic
+                                                                                                                         Slightly Acidic
+                                                                                                                         Neutral
+                                                         11.71                                            42.44
+                                                                                                                         Slightly Alkaline
+                                                                                                                         Strongly Alkaline
+                                                                                                                         Very Strongly Alkaline
+
+
+
+
+                                                                  25.42
+
+
+                                       Fig. 3 Soil Reaction (pH) status (% of arable lands) under different class
+
+
+
+
+                                       Table 1 Soil reaction (pH) status (area and percentage of arable lands) under different pH
+                                       class
+
+                                       Soil Reaction (pH) Class                               Area (ha)             Percentage of Arable Land
+
+                                       Very Strongly to Strongly Acidic                       3921994                         45.67
+       14                              Slightly Acidic                                        2182698                         25.42                                                                          15
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                  Soil Fertility Atlas Bangladesh 2020
+                                       Neutral                                                1005558                          11.71
+
+                                       Slightly Alkaline                                       1459510                          17
+
+                                       Strongly Alkaline                                        17039                           0.2
+
+                                       Very Strongly Alkaline                                    65                           Trace
+
+                                       Total                                                  8586863                        100.00
+
+
+
+
+                                                                                                                                                  Fig. 4 Soil Organic Matter Status Map, Year 2020.
+                                                                    Soil Organic Matter Status 2020
+
+
+                                                                              4.58 1.40 4.75
+
+
+                                                                                                                             Very Low
+                                                                                                                             Low
+                                                                                                       30.08                 Medium
+                                                                                                                             High
+                                                                                                                             Very High
+
+
+
+                                                                 59.19
+
+
+
+                                       Fig. 5 Soil organic matter status (% of arable lands) under different class
+
+
+
+
+                                       Table 2 Organic matter status (area and percentage of arable lands) under different fertility
+                                       class
+
+                                       Fertility Class                                     Area (Ha)                 Percentage of arable land
+
+                                       Very Low to Low                                      2990355                            34.83
+
+                                       Medium                                               5082396                            59.19
+      16                               High                                                  393512                            4.58                                                                                                           17
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                                                  Soil Fertility Atlas Bangladesh 2020
+                                       Very High                                             120601                             1.4
+
+                                       Total                                                8586864                           100.00
+
+
+
+
+                                                                                                                                                 Fig. 6 Phosphorus Status Map for Loamy to Clayey Soils of Upland Crops, Year 2020.
+                                                              Phosphorus Status for Upland Crops 2020
+
+                                                                               4.60
+                                                                                           15.06
+                                                                        8.16
+
+                                                                                                                         Very Low
+                                                               10.33                                                     Low
+                                                                                                                         Medium
+                                                                                                                         Optimum
+                                                                                                                         High
+                                                                                                                         Very High
+                                                                                                    41.10
+                                                                20.75
+
+
+
+
+                                       Fig. 7 Phosphorus status (% of arable lands) under different fertility class for loamy to clayey soils of
+                                       upland crops.
+
+
+
+
+                                       Table 3 Phosphorus status (area and percentage of arable lands) under different fertility
+                                       class for loamy to clayey soils of upland crops
+
+                                       Fertility Class                                   Area (Ha)              Percentage of arable land
+
+                                       Very Low to Low                                    4822353                            56.16
+      18                                                                                                                                                                                                                                             19
+                                       Medium                                             1781569                            20.75
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                                                          Soil Fertility Atlas Bangladesh 2020
+                                       Optimum                                             887376                            10.33
+
+                                       High to Very High                                  109566                             12.76
+
+                                       Total                                              8586864                           100.00
+
+
+
+
+                                                                                                                                                   Fig. 8 Phosphorus Status Map for Loamy to Clayey Soils of Wetland Rice Crops, Year 2020.
+                                                             Phosphorus Status for Wet Land rice Crops 2020
+
+
+                                                                             6.54
+                                                                                          10.35
+                                                                     9.38
+                                                                                                                              Very Low
+                                                                                                                              Low
+                                                                                                                              Medium
+                                                             12.38
+                                                                                                                              Optimum
+                                                                                                      39.92                   High
+                                                                                                                              Very High
+
+
+
+                                                                 21.43
+
+
+
+
+                                       Fig. 9 Phosphorus status (% of arable lands) under different fertility class for loamy to clayey soils of
+                                       wetland rice crops.
+
+
+
+
+                                       Table 4 Phosphorus status (area and percentage of arable lands) under different fertility
+                                       class for loamy to clayey soils of wetland rice crops
+
+                                       Fertility Class                                    Area (Ha)             Percentage of arable land
+     20                                                                                                                                                                                                                                        21
+                                       Very Low to Low                                     4316455                           50.27
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                                                    Soil Fertility Atlas Bangladesh 2020
+                                       Medium                                              1840200                           21.43
+
+                                       Optimum                                             1063152                           12.38
+
+                                       High to Very High                                   1367056                           15.92
+
+                                       Total                                              8586864                           100.00
+
+
+
+
+                                                                                                                                                   Fig. 10 Potassium Status Map for Loamy to Clayey Soils of Upland Crops, Year 2020.
+                                                              Potassium Status for Upland Crops 2020
+
+                                                                                3.35 1.58
+                                                                         3.91
+                                                                  9.37
+                                                                                                                                 Very Low
+                                                                                                                                 Low
+                                                                                                                                 Medium
+                                                                                                                                 Optimum
+                                                                                                                                 High
+                                                                                                        58.27
+                                                          23.51                                                                  Very High
+
+
+
+
+                                       Fig. 11 Potassium status (% of arable lands) under different fertility class for loamy to clayey soils of upland
+                                       crops.
+
+
+
+
+                                       Table 5 Potassium status (area and percentage of arable lands) under different fertility class
+                                       for loamy to clayey soils of upland crops
+
+                                       Fertility Class                                      Area (Ha)                Percentage of arable land
+      22                                                                                                                                                                                                                                                   23
+                                       Very Low to Low                                        5139339                             59.85
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                                                                 Soil Fertility Atlas Bangladesh 2020
+                                       Medium                                                2018590                              23.51
+
+                                       Optimum                                                805010                               9.37
+
+                                       High to Very High                                      623925                               7.27
+
+                                       Total                                                 8586864                             100.00
+
+
+
+
+                                                                                                                                                          Fig. 12 Potassium Status Map for Loamy to Clayey Soils of Wetland Rice Crops, Year 2020.
+                                                              Potassium Status Wet Land Rice Crops 2020
+
+                                                                            6.34 0.43
+                                                                     6.20
+
+
+                                                             13.36                                                       Very Low
+                                                                                                                         Low
+                                                                                                      42.80              Medium
+                                                                                                                         Optimum
+                                                                                                                         High
+                                                                                                                         Very High
+
+
+                                                                  30.86
+
+
+
+                                       Fig. 13 Potassium status (% of arable lands) under different fertility class for loamy to clayey soils of
+                                       wetland rice crops.
+
+
+
+
+                                       Table 6 Potassium status (area and percentage of arable lands) under different fertility class
+                                       for loamy to clayey soils of wetland rice crops
+
+                                       Fertility Class                                   Area (Ha)              Percentage of arable land
+
+                                       Very Low to Low                                    3712252                            43.23
+
+      24                               Medium                                             2650264                            30.87                                                                                                          25
+                                       Optimum                                            1147473                            13.36
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                                                  Soil Fertility Atlas Bangladesh 2020
+                                       High to Very High                                  1076875                            12.54
+
+                                       Total                                              8586864                           100.00
+
+
+
+
+                                                                                                                                                   Fig. 14 Sulphur Status Map for Loamy to Clayey Soils of Upland Crops, Year 2020.
+                                                                     Sulphur Status Upland Crops 2020
+
+
+                                                                                        4.09
+                                                                        13.50
+
+                                                                                                                                  Very Low
+                                                                                                                                  Low
+                                                             13.67                                       31.56                    Medium
+                                                                                                                                  Optimum
+                                                                                                                                  High
+                                                                                                                                  Very High
+
+                                                                14.73
+
+
+                                                                                       22.44
+
+                                       Fig. 15 Sulphur status (% of arable lands) under different fertility class for loamy to clayey soils of upland
+                                       crops.
+
+
+
+
+                                       Table 7 Sulphur status (area and percentage of arable lands) under different fertility class for
+                                       loamy to clayey soils of upland crops
+
+                                       Fertility Class                                     Area (Ha)                Percentage of arable land
+
+                                       Very Low to Low                                         3061223                           35.66
+      26                                                                                                                                                                                                                                                27
+                                       Medium                                                  1927100                           22.44
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                                                                             Soil Fertility Atlas Bangladesh 2020
+                                       Optimum                                                 1265155                           14.73
+
+                                       High to Very High                                       2333386                           27.17
+
+                                       Total                                                   8586864                          100.00
+
+
+
+
+                                                                                                                                                        Fig. 16 Sulphur Status Map for Loamy to Clayey Soils of Wetland Rice Crops, Year 2020.
+                                                                Sulphur Status Wet Land Rice Crops 2020
+
+
+
+                                                                              8.12         10.55
+
+                                                                    9.31
+                                                                                                                                   Very Low
+                                                                                                                                   Low
+                                                                                                                                   Medium
+                                                            15.21                                         35.86                    Optimum
+                                                                                                                                   High
+                                                                                                                                   Very High
+
+
+
+
+                                                                           20.96
+
+                                       Fig. 17 Sulphur status (% of arable lands) under different fertility class for loamy to clayey soils of wetland
+                                       rice crops.
+
+
+
+
+                                       Table 8 Sulphur status (area and percentage of arable lands) under different fertility class
+                                       for loamy to clayey soils of wetland rice crops
+
+                                       Fertility Class                                      Area (Ha)                Percentage of arable land
+
+                                       Very Low to Low                                       3985000                              46.41
+     28                                                                                                                                                                                              29
+                                       Medium                                                1799788                             20.96
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                           Soil Fertility Atlas Bangladesh 2020
+                                       Optimum                                               1305808                              15.21
+
+                                       High to Very High                                     1496268                              17.43
+
+                                       Total                                                 8586864                             100.00
+
+
+
+
+                                                                                                                                                         Fig. 18 Zinc Status Map, Year 2020.
+                                                                          Zinc Status in Soils 2020
+
+
+                                                                              4.65 2.27 2.70
+
+                                                                  11.54
+                                                                                                         28.87                Very Low
+                                                                                                                              Low
+                                                                                                                              Medium
+                                                                                                                              Optimum
+                                                                                                                              High
+                                                                                                                              Very High
+
+
+
+
+                                                                      49.97
+
+
+                                       Fig. 19 Zinc status (area and percentage of arable lands) under different fertility class.
+
+
+
+
+                                       Table 9 Zinc status (area and percentage of arable lands) under different fertility class
+
+                                       Fertility Class                                      Area (Ha)               Percentage of arable land
+
+                                       Very Low to Low                                         6769975                              78.84
+
+                                       Medium                                                  990510                               11.54
+     30                                                                                                                                                                                       31
+                                       Optimum                                                 399444                                4.65
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                   Soil Fertility Atlas Bangladesh 2020
+                                       High to Very High                                       426935                                4.97
+
+                                       Total                                                   8586864                              100.00
+
+
+
+
+                                                                                                                                                Fig. 20 Boron Status Map, Year 2020.
+                                                                          Boron Status in Soils 2020
+
+                                                                                           6.34
+                                                                         16.51
+
+
+                                                                                                            24.44                Very Low
+                                                                                                                                 Low
+                                                              9.44                                                               Medium
+                                                                                                                                 Optimum
+                                                                                                                                 High
+                                                                                                                                 Very High
+
+                                                                 15.90
+
+
+                                                                                                  27.37
+
+
+                                       Fig. 21 Boron status (area and percentage of arable lands) under different fertility class.
+
+
+
+
+                                       Table 10 Boron status (area and percentage of arable lands) under different fertility class
+
+                                       Fertility Class                                      Area (Ha)                Percentage of arable land
+
+                                       Very Low to Low                                        2642975                                30.78
+
+      32                               Medium                                                2350285                                 27.37                                                      33
+
+                                       Optimum                                                1365198                                15.90
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                      Soil Fertility Atlas Bangladesh 2020
+                                       High to Very High                                     2228434                                 25.95
+
+                                       Total                                                 8586864                                 100.00
+
+
+
+
+                                                                                                                                                 Fig. 22 Calcium Status Map, Year 2020.
+                                                                        Calcium Status in Soils 2020
+
+
+                                                                                         4.91
+
+
+                                                                                                          19.62
+                                                                                                                                   Very Low
+                                                             39.04                                                                 Low
+                                                                                                                                   Medium
+                                                                                                                                   Optimum
+                                                                                                                                   High
+                                                                                                                                   Very High
+                                                                                                            15.27
+
+
+
+
+                                                                           9.35             11.81
+
+
+                                       Fig. 23 Calcium status (area and percentage of arable lands) under different fertility class.
+
+
+
+
+                                       Table 10 Calcium status (area and percentage of arable lands) under different fertility class
+
+                                       Fertility Class                                      Area (Ha)                Percentage of arable land
+
+                                       Very Low to Low                                          2106053                           24.53
+      34                                                                                                                                                                                          35
+                                       Medium                                                   1311470                           15.27
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020                                                                                                                                                        Soil Fertility Atlas Bangladesh 2020
+                                       Optimum                                                  1014359                            11.81
+
+                                       High to Very High                                        4154982                           48.39
+
+                                       Total                                                 8586864                             100.00
+
+
+
+
+                                                                                                                                                 Fig. 24 Magnesium Status Map, Year 2020.
+                                                                 Magnesium Status in Soils 2020
+
+
+                                                                                   3.66
+                                                                                            8.65
+
+                                                                                                                                  Very Low
+                                                                                                      9.78
+                                                                                                                                  Low
+                                                                                                                                  Medium
+                                                                                                                                  Optimum
+                                                         56.65                                             10.43                  High
+                                                                                                                                  Very High
+
+
+
+                                                                                                   10.83
+
+
+
+                                       Fig. 25 Magnesium status (area and percentage of arable lands) under different fertility class.
+
+
+
+
+                                       Table 10 Magnesium status (area and percentage of arable lands) under different fertility
+                                       class
+
+                                       Fertility Class                                     Area (Ha)                Percentage of arable land
+      36                               Very Low to Low                                      1056740                              12.31
+
+
+
+
+Soil Fertility Atlas Bangladesh 2020
+                                       Medium                                                839835                              9.78
+
+                                       Optimum                                               895933                              10.43
+
+                                       High to Very High                                    5794356                              67.48
+
+                                       Total                                                8586864                             100.00
+

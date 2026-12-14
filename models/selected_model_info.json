@@ -1,0 +1,5 @@
+{
+  "model_name": "ANN",
+  "model_type": "keras",
+  "model_path": "models/ann_crop_recommender.keras"
+}
