@@ -621,7 +621,7 @@ export const MainLayout: React.FC<MainLayoutProps> = ({
                     text-[#8bc76a]
                   " />
 
-                  Sri Lanka
+                  Bangladesh
 
                 </span>
 
@@ -740,9 +740,9 @@ export const MainLayout: React.FC<MainLayoutProps> = ({
                 leading-relaxed
               ">
 
-                Designed for Sri Lankan
+                Designed for Bangladeshi
                 cultivation conditions across
-                Maha and Yala seasons.
+                Rabi, Kharif-I and Kharif-II seasons.
 
               </p>
 
@@ -768,7 +768,7 @@ export const MainLayout: React.FC<MainLayoutProps> = ({
                   text-[#9bd078]
                 " />
 
-                25 Districts
+                64 Districts
 
               </div>
 

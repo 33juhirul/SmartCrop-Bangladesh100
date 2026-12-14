@@ -15,7 +15,7 @@ export const CROP_DATABASE: Record<string, RecommendedCrop> = {
     optimalTemperature: '15°C - 22°C (Up-country & Intermediate elevations)',
     marketDemand: 'Consistently strong demand across Dambulla, Keppetipola, and Colombo markets',
     image: 'https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=1000&q=80',
-    overview: 'Carrots thrive remarkably in Sri Lanka’s cooler highland soils such as Nuwara Eliya, Badulla, and parts of Kandy. With careful furrow management and adequate phosphorus availability, carrots offer fast crop rotation cycles and exceptional retail profit margins.',
+    overview: 'Crop suitability depends on local soil properties, seasonal conditions, water availability and farm management. Validate recommendations with local agricultural guidance.',
     alternativeCrops: ['Beans', 'Leeks', 'Beetroot'],
     timeline: [
       { phase: 'Phase 1', title: 'Land Preparation & Bed Making', period: 'Days 1 - 10', description: 'Deep ploughing down to 30cm to remove stones. Form raised beds 1m wide with fine tilth and well-decomposed cattle manure.' },
@@ -38,7 +38,7 @@ export const CROP_DATABASE: Record<string, RecommendedCrop> = {
     optimalTemperature: '20°C - 28°C (Mid-country and Dry Zone irrigated)',
     marketDemand: 'High commercial demand for culinary use and local sauce processors',
     image: 'https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=1000&q=80',
-    overview: 'Tomato is a high-value cash crop in Matale, Badulla, Anuradhapura, and Nuwara Eliya. High-yielding hybrid varieties demonstrate strong resilience to seasonal heat and deliver multiple harvesting flushes.',
+    overview: 'Crop suitability depends on local soil properties, seasonal conditions, water availability and farm management. Validate recommendations with local agricultural guidance.',
     alternativeCrops: ['Capsicum', 'Brinjal', 'Bush Beans'],
     timeline: [
       { phase: 'Phase 1', title: 'Nursery & Bed Preparation', period: 'Days 1 - 20', description: 'Raise healthy seedlings in protected tray nurseries with coco-peat. Prepare main field ridges.' },
@@ -61,7 +61,7 @@ export const CROP_DATABASE: Record<string, RecommendedCrop> = {
     optimalTemperature: '24°C - 32°C (Dry & Intermediate Zones)',
     marketDemand: 'Guaranteed purchase through feed millers, animal nutrition sectors, and food starch mills',
     image: 'https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=1000&q=80',
-    overview: 'Maize is Sri Lanka’s most critical commercial field crop in Anuradhapura, Monaragala, Ampara, and Kurunegala. With lower risk of market price collapse and subsidized seed access, it provides steady financial returns.',
+    overview: 'Crop suitability depends on local soil properties, seasonal conditions, water availability and farm management. Validate recommendations with local agricultural guidance.',
     alternativeCrops: ['Sorghum', 'Finger Millet (Kurakkan)', 'Soybean'],
     timeline: [
       { phase: 'Phase 1', title: 'Tillage & Direct Seeding', period: 'Days 1 - 10', description: 'Plough field twice after first monsoon showers. Seed at 60cm x 25cm spacing with basal fertilizer.' },
@@ -82,9 +82,9 @@ export const CROP_DATABASE: Record<string, RecommendedCrop> = {
     expectedYield: '6 - 9 MT / Acre (fresh)',
     soilSuitability: 'Fertile, well-aerated sandy loam with excellent drainage',
     optimalTemperature: '22°C - 30°C',
-    marketDemand: 'High wholesale demand, but susceptible to seasonal market glut during peak Maha harvesting',
+    marketDemand: 'High wholesale demand, but susceptible to seasonal market glut during peak seasonal harvesting',
     image: 'https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=1000&q=80',
-    overview: 'Green Chilli (MI-2 and Arunalu varieties) provides rapid weekly cash flow for farmers in Anuradhapura, Jaffna, Puttalam, and Hambantota. Because many farmers planted chilli this season, SmartCrop flags a potential market supply spike.',
+    overview: 'Crop suitability depends on local soil properties, seasonal conditions, water availability and farm management. Validate recommendations with local agricultural guidance.',
     alternativeCrops: ['Beans', 'Leeks', 'Bitter Gourd'],
     timeline: [
       { phase: 'Phase 1', title: 'Seedling Nursery', period: 'Days 1 - 25', description: 'Germinate treated seeds under shade netting to prevent vector insects like thrips and whiteflies.' },
@@ -107,7 +107,7 @@ export const CROP_DATABASE: Record<string, RecommendedCrop> = {
     optimalTemperature: '25°C - 34°C (All agro-climatic zones)',
     marketDemand: 'Staple national grain with guaranteed government minimum buying price (PMB)',
     image: 'https://images.unsplash.com/photo-1536657464919-892534f60d6e?auto=format&fit=crop&w=1000&q=80',
-    overview: 'Paddy is the backbone of Sri Lankan agriculture. Ideal for Maha rainfall or Yala major irrigation schemes (Mahaweli, Rajanganaya, Gal Oya). Stable, secure, and low financial volatility.',
+    overview: 'Crop suitability depends on local soil properties, seasonal conditions, water availability and farm management. Validate recommendations with local agricultural guidance.',
     alternativeCrops: ['Finger Millet', 'Maize', 'Green Gram'],
     timeline: [
       { phase: 'Phase 1', title: 'Puddling & Bund Repair', period: 'Days 1 - 14', description: 'Wet tillage, bund plastering, and levelling to establish 5cm standing water layer.' },
@@ -127,10 +127,10 @@ export const CROP_DATABASE: Record<string, RecommendedCrop> = {
     surplus: false,
     expectedYield: '8 - 11 MT / Acre',
     soilSuitability: 'Friable sandy loam rich in organic compost',
-    optimalTemperature: '22°C - 33°C (Dry Zone Yala focus in Matale/Dambulla)',
+    optimalTemperature: '22°C - 33°C (Seasonal cultivation conditions)',
     marketDemand: 'Strategic national crop with protective seasonal import cess and high trade volumes',
     image: 'https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=1000&q=80',
-    overview: 'Cultivated heavily in Matale (Dambulla, Galewela) and Anuradhapura during the Yala season. Highly profitable when timed right before festive seasons.',
+    overview: 'Crop suitability depends on local soil properties, seasonal conditions, water availability and farm management. Validate recommendations with local agricultural guidance.',
     alternativeCrops: ['Red Onion', 'Garlic', 'Chilli'],
     timeline: [
       { phase: 'Phase 1', title: 'Nursery Beds & Seed Care', period: 'Days 1 - 35', description: 'Raise seedlings on raised nursery beds treated with Trichoderma for root health.' },
@@ -176,7 +176,7 @@ export const CROP_DATABASE: Record<string, RecommendedCrop> = {
     optimalTemperature: '14°C - 20°C (Highlands)',
     marketDemand: 'Steady demand in hotel, culinary, and export trade',
     image: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=1000&q=80',
-    overview: 'Popular highland crop in Nuwara Eliya and Badulla. Resilient to light temperature drops and reliable financial return.',
+    overview: 'Crop suitability depends on local soil properties, seasonal conditions, water availability and farm management. Validate recommendations with local agricultural guidance.',
     alternativeCrops: ['Carrot', 'Cabbage', 'Beetroot'],
     timeline: [
       { phase: 'Phase 1', title: 'Seed Bed Germination', period: 'Days 1 - 25', description: 'Grow in shaded seedbeds.' },
@@ -222,7 +222,7 @@ export const CROP_DATABASE: Record<string, RecommendedCrop> = {
     optimalTemperature: '15°C - 20°C',
     marketDemand: 'High domestic demand; commands premium price over imported varieties',
     image: 'https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=1000&q=80',
-    overview: 'Premium cash crop in Nuwara Eliya and Welimada. High seed cost but potentially the largest gross income per acre.',
+    overview: 'Crop suitability depends on local soil properties, seasonal conditions, water availability and farm management. Validate recommendations with local agricultural guidance.',
     alternativeCrops: ['Sweet Potato', 'Carrot', 'Beetroot'],
     timeline: [
       { phase: 'Phase 1', title: 'Seed Tuber Sprouting', period: 'Days 1 - 15', description: 'Chit certified disease-free seed tubers in diffused light.' },

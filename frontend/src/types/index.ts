@@ -51,7 +51,7 @@ export interface PredictionResponse {
   recommended_crops: RecommendedCrop[];
   district: string;
   season: SeasonType;
-  features: PredictionFeatures;
+  features?: PredictionFeatures;
 }
 
 export interface SriLankanDistrict {

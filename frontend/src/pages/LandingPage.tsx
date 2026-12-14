@@ -30,7 +30,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         {/* Background Image */}
         <img
           src="/images/cover.jpg"
-          alt="Sri Lankan agricultural field"
+          alt="Bangladesh agricultural field"
           className="absolute inset-0 w-full h-full object-cover"
         />
 
@@ -49,7 +49,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
 
             <div className="inline-flex items-center gap-2 text-green-100 font-semibold text-sm mb-5">
               <Leaf className="w-4 h-4" />
-              Smart Farming for Sri Lanka
+              Smart Farming for Bangladesh
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.08]">
@@ -62,7 +62,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
             <p className="mt-6 text-base sm:text-lg text-green-50/90 leading-relaxed max-w-xl">
               SmartCrop combines soil information, forecast weather
               conditions and an Artificial Neural Network to recommend
-              suitable crops for Sri Lankan farmers.
+              suitable crops for Bangladeshi farmers.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
@@ -152,11 +152,11 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                 shadow-xl
               ">
                 <p className="text-2xl font-extrabold">
-                  25
+                  64
                 </p>
 
                 <p className="text-xs text-green-100">
-                  Sri Lankan Districts
+                  Districts of Bangladesh
                 </p>
               </div>
 
@@ -180,10 +180,8 @@ export const LandingPage: React.FC<LandingPageProps> = ({
               </h2>
 
               <p className="mt-5 text-stone-600 leading-relaxed">
-                Simply select your district and cultivation season.
-                SmartCrop automatically retrieves regional soil information
-                and forecast weather conditions before generating crop
-                recommendations using the trained ANN model.
+                Select your district in Bangladesh and cultivation season.
+                SmartCrop uses soil information, regional weather data and an Artificial Neural Network (ANN) to generate experimental crop recommendations for Bangladeshi agricultural conditions.
               </p>
 
               <button

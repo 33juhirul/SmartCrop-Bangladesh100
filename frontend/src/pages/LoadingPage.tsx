@@ -92,7 +92,7 @@ export const LoadingPage: React.FC<LoadingPageProps> = ({
             </motion.div>
           </AnimatePresence>
           <p className="text-xs text-stone-500 mt-1 font-medium">
-            Trained ANN model processing Sri Lankan agronomic parameters...
+            Processing experimental crop suitability recommendations...
           </p>
         </div>
 

@@ -30,7 +30,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onStartWizard }) => {
           About SmartCrop
         </h1>
         <p className="mt-4 text-base sm:text-lg text-stone-600 leading-relaxed">
-          AI-Powered Smart Crop Recommendation System with Crop Surplus Prevention for Sri Lankan Farmers.
+          AI-Powered Crop Recommendation System designed for Bangladesh using soil, seasonal and regional agricultural data.
         </p>
       </div>
 
@@ -46,9 +46,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onStartWizard }) => {
         </div>
 
         <p className="text-stone-700 text-base leading-relaxed">
-          Agriculture in Sri Lanka faces severe seasonal imbalances: either crops fail due to climatic mismatches, 
-          or too many farmers cultivate the exact same commodity simultaneously, sparking destructive market gluts 
-          where produce is sold below harvesting cost or discarded entirely.
+          Bangladesh agriculture depends on regional soil conditions, seasonal rainfall and crop suitability. SmartCrop aims to support better planting decisions through data-driven crop recommendations.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 pt-2">
@@ -85,7 +83,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onStartWizard }) => {
             AI Technologies Used
           </h2>
           <p className="mt-2 text-sm text-stone-600">
-            Architected using modern machine learning pipelines and Sri Lankan agrarian datasets.
+            Developed using machine learning pipelines and Bangladesh-focused agricultural datasets.
           </p>
         </div>
 
@@ -104,7 +102,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onStartWizard }) => {
               </div>
             </div>
             <p className="text-xs text-stone-600 leading-relaxed">
-              Trained multi-layer perceptron neural network calibrated on thousands of historical Sri Lankan cultivation records. 
+              The current multi-layer perceptron (MLP) model is an experimental model originally trained using Sri Lankan crop data. It has not yet been validated for Bangladesh. 
               The ANN maps non-linear interactions between soil minerals (N, P, K), rainfall, temperature gradients, and crop yields 
               to compute probability scores for every crop.
             </p>
@@ -128,12 +126,11 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onStartWizard }) => {
               </div>
             </div>
             <p className="text-xs text-stone-600 leading-relaxed">
-              Integrates Sri Lanka Meteorological Department seasonal rainfall cycles, Southwest and Northeast monsoon models, 
-              and humidity projections tailored to each district's agro-climatic boundaries.
+              Uses available historical Bangladesh district-level weather information for seasonal context. Dedicated LSTM/GRU forecasting is planned for future development.
             </p>
             <div className="pt-2 flex items-center gap-2 text-xs font-semibold text-stone-700">
               <CheckCircle2 className="w-4 h-4 text-sky-600" />
-              <span>Yala (May-Aug) & Maha (Sep-Mar) Seasonal Tracking</span>
+              <span>Rabi, Kharif-I and Kharif-II Seasonal Context</span>
             </div>
           </div>
 
@@ -174,12 +171,11 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onStartWizard }) => {
               </div>
             </div>
             <p className="text-xs text-stone-600 leading-relaxed">
-              Monitors regional farmer cultivation patterns to detect early over-concentration in single crops (e.g. green chilli, 
-              carrots, or tomatoes) and dynamically generates high-yield alternative crop pathways.
+              Dynamic regional surplus monitoring and farmer planting-intention analysis are planned future features. They are not yet implemented in this version.
             </p>
             <div className="pt-2 flex items-center gap-2 text-xs font-semibold text-stone-700">
               <CheckCircle2 className="w-4 h-4 text-amber-600" />
-              <span>Protects Farmgate Incomes Against Price Crashes</span>
+              <span>Planned Feature — Dynamic Surplus Risk Analysis</span>
             </div>
           </div>
         </div>
@@ -191,7 +187,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onStartWizard }) => {
           Ready to Experience Data-Driven Agriculture?
         </h3>
         <p className="text-emerald-100 text-sm max-w-xl mx-auto">
-          Try the SmartCrop recommendation engine for your farm acreage in any Sri Lankan district.
+          Explore experimental crop recommendations for agricultural locations across Bangladesh.
         </p>
         <div className="pt-2">
           <button
